@@ -1,0 +1,7 @@
+:root {
+  --acp-user-bg: var(--muted);
+  --acp-agent-bg: var(--card);
+  --acp-thought-bg: color-mix(in srgb, var(--accent) 10%, var(--card));
+  --acp-tool-bg: color-mix(in srgb, var(--primary) 5%, var(--card));
+  --acp-streaming-cursor: var(--primary);
+}

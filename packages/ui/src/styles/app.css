@@ -1,0 +1,6 @@
+@import "@mariozechner/mini-lit/dist/styles/themes/default.css";
+@source "../../../node_modules/@mariozechner/mini-lit/dist";
+@import "tailwindcss";
+
+/* ACP-specific tokens on top of mini-lit */
+@import "./acp-tokens.css";

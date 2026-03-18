@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACP Web Client</title>
+  <link rel="stylesheet" href="../packages/ui/src/styles/app.css" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+    acp-app {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <acp-app ws="ws://localhost:8765" auto-connect></acp-app>
+  <script type="module" src="../packages/ui/src/index.ts"></script>
+</body>
+</html>

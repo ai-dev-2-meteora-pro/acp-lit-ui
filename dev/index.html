@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACP Web Client — Dev</title>
+  <link rel="stylesheet" href="../packages/ui/src/styles/app.css">
+</head>
+<body>
+  <acp-app id="app"></acp-app>
+
+  <script type="module">
+    import '../packages/ui/src/index.ts';
+
+    const params = new URLSearchParams(location.search);
+    const wsUrl = params.get('ws') || 'ws://localhost:8765';
+
+    const app = document.getElementById('app');
+    app.setAttribute('ws', wsUrl);
+    app.setAttribute('auto-connect', '');
+  </script>
+</body>
+</html>
